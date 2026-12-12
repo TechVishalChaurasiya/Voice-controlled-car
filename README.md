@@ -55,3 +55,6 @@ The uploaded project image shows the hardware implementation of the voice contro
 **Vishal Chaurasiya**
 
 GitHub: [TechVishalChaurasiya](https://github.com/TechVishalChaurasiya)
+## 📷 Project Image
+
+![Voice Controlled Car](WhatsApp%20Image%202026-12-12%20at%208.17.09%20PM%20(1).jpeg)
