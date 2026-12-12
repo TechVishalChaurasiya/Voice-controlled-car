@@ -58,3 +58,6 @@ GitHub: [TechVishalChaurasiya](https://github.com/TechVishalChaurasiya)
 ## 📷 Project Image
 
 ![Voice Controlled Car](WhatsApp%20Image%202026-12-12%20at%208.17.09%20PM%20(1).jpeg)
+## 🎥 Demo Video
+
+[▶ Watch Voice Controlled Car Demo](https://github.com/TechVishalChaurasiya/Voice-controlled-car/blob/main/WhatsApp%20Video%202026-12-12%20at%208.17.14%20PM.mp4)
